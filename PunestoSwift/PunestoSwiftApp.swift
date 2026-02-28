@@ -4,7 +4,7 @@ import SwiftUI
 struct PunestoSwiftApp: App {
     var body: some Scene {
         WindowGroup {
-            LoginView()
+            CalculatorView()
         }
     }
 }
